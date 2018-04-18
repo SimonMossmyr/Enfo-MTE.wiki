@@ -1,1 +1,1 @@
-Welcome to the Enfo-MTE wiki!
+Welcome to the Enfo-MTE wiki! Navigate to its pages on the sidebar.
