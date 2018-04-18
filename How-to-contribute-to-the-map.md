@@ -14,4 +14,4 @@ After you've changed all you want in SharpCraft WEX, save the map, close it and 
 
 1. Open the map in MPQMaster using the listfile,
 2. Extract _all_ files and directories found within to the repository's raw mpq folder `X:\...\Enfo-MTE-repository\w3x-mpq-raw\`,
-3. Commit changes and create a Pull Request.
+3. Commit changes using your favorite git software and create a Pull Request.
